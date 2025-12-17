@@ -1,0 +1,16 @@
+# Capture d'écran
+mss>=9.0.0
+
+# Hotkey global
+keyboard>=0.13.5
+
+# Traitement d'image et vision
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Interface graphique
+# Note: tkinter est inclus avec Python, pas besoin de l'installer séparément
